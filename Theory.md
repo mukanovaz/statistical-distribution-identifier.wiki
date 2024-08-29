@@ -162,4 +162,4 @@ In statistics, the [Residual sum of squares](https://en.wikipedia.org/wiki/Resid
 
 $$RSS = \sum_{i=1}^{n}(y_i - f(x_i))^2$$
 
-Where $y_i$ is followed by $d_i$ (see section [Theory#density-histogram](Density histogram)) and $f(x_i)$ is followed by the probability density function (see section [Theory#probability-density](Probability density)).
+Where $y_i$ is followed by $d_i$ (see section [Density histogram](Theory#density-histogram)) and $f(x_i)$ is followed by the probability density function (see section [Probability density](Theory#probability-density)).
