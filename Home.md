@@ -3,8 +3,8 @@
 
 ## Theory
 
-* [**Original idea**](Original-idea#original-idea)
-* [**The main idea**]()
+* [**Original idea**](Theory#original-idea)
+* [**The main idea**](Theory#the-main-idea)
 * [**Maximum likelihood estimation**]()
     * Normal distribution 
     * Exponential distribution 
