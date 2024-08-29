@@ -5,7 +5,7 @@
 
 * [**Original idea**](Theory#original-idea)
 * [**The main idea**](Theory#the-main-idea)
-* [**Maximum likelihood estimation**]()
+* [**Maximum likelihood estimation**](Theory#maximum-likelihood-estimation)
     * Normal distribution 
     * Exponential distribution 
     * Poisson distribution 
