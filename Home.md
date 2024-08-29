@@ -17,7 +17,7 @@
     * Probability density for the Poisson distribution 
 * [**Frequency histogram (frequency histogram)**]()
 * [**Density histogram**]()
-* [**Residual sum of squares (RSS)**]()
+* [**Residual sum of squares (RSS)**](Theory#residual-sum-of-squares-rss)
 
 ## Implementation 
 
