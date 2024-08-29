@@ -76,3 +76,13 @@ $$
 
 Where $X_1 .. X_n$ are random data. The parameters of the uniform distribution correspond to the minimum (a) and maximum (b) values of the data.
 
+
+
+## TODO
+
+## Residual sum of squares (RSS)
+In statistics, the [Residual sum of squares](https://en.wikipedia.org/wiki/Residual_sum_of_squares) is the sum of the squares of the differences between the data and the estimation model, in our case the assumed distribution. The smaller the RSS value, the smaller the difference between the observed and expected data. This value is used as an optimal criterion for parameter and model selection (probability distribution).
+
+$$RSS = \sum_{i=1}^{n}(y_i - f(x_i))^2$$
+
+Where $y_i$ is followed by $d_i$ (see section \ref{densitysec}) and $f(x_i)$ is followed by the probability density function (see section \ref{pdfsec}).
