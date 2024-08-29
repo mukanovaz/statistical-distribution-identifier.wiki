@@ -78,7 +78,7 @@ Where $X_1 .. X_n$ are random data. The parameters of the uniform distribution c
 
 
 
-## Probability density
+# Probability density
 
 In probability theory, the probability density is the function whose integration over any sample yields the relative probability. If ${\displaystyle \rho (x)}$ is the probability density of a continuous random variable ${\displaystyle X}$, then:
 
@@ -90,25 +90,25 @@ where ${\displaystyle \Omega }$ is the defining domain of ${\displaystyle X}$. F
 
 Next, the probability density functions for each distribution that have been used in this paper will be shown.
 
-### Probability density for normal distribution
+## Probability density for normal distribution
 
 $$
 f(x) = \frac{e^{- X^2 / 2}}{\sqrt{2 \pi}}
 $$
 
-### Probability density for exponential distribution
+## Probability density for exponential distribution
 
 $$
 f(x) = e^{- X}
 $$
 
-### Probability density for uniform distribution
+## Probability density for uniform distribution
 
 $$
 f(x) = 1
 $$
 
-### Probability density for the Poisson distribution
+## Probability density for the Poisson distribution
 
 $$
 f(x) = \frac{e^{-mu} \mu^X}{X!},
@@ -116,7 +116,7 @@ $$
 
 where $\mu$ is the mean of the Poisson distribution and $X$ is a random value.
 
-## Frequency histogram
+# Frequency histogram
 
 A frequency histogram is a graphical representation of the distribution of data using a bar chart with bars of equal width, expressing the width of the intervals (classes), with the height of the bars expressing the frequency of the observed variable in a given interval. It is important to choose the correct interval width, as an incorrect interval width can reduce the information value of the chart.
 
@@ -144,7 +144,7 @@ $$
 
 where $binCount$ is the number of columns in the histogram and $w$ is the column width.
 
-## Density histogram
+# Density histogram
 
 A density histogram differs from a frequency histogram in that its columns show units that make the sum of all column values equivalent to 1 ([https://math.stackexchange.com/questions/2666834/what-is-the-difference-between-frequency-and-density-in-a-histogram](Difference between Frequency and Density in a Histogram)). This allows values to be compared with the probability density function (PDF) of the distribution, whose integral is also equal to 1.
 
@@ -157,9 +157,9 @@ $$
 
 ![image](https://github.com/user-attachments/assets/f10a5f9d-ea5c-4c53-a7e7-029b60aec6a3)
 
-## Residual sum of squares (RSS)
+# Residual sum of squares (RSS)
 In statistics, the [Residual sum of squares](https://en.wikipedia.org/wiki/Residual_sum_of_squares) is the sum of the squares of the differences between the data and the estimation model, in our case the assumed distribution. The smaller the RSS value, the smaller the difference between the observed and expected data. This value is used as an optimal criterion for parameter and model selection (probability distribution).
 
 $$RSS = \sum_{i=1}^{n}(y_i - f(x_i))^2$$
 
-Where $y_i$ is followed by $d_i$ (see section \ref{densitysec}) and $f(x_i)$ is followed by the probability density function (see section \ref{pdfsec}).
+Where $y_i$ is followed by $d_i$ (see section [Theory#density-histogram](Density histogram)) and $f(x_i)$ is followed by the probability density function (see section [Theory#probability-density](Probability density)).
