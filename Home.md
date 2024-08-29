@@ -3,7 +3,7 @@
 
 ## Theory
 
-* [**Original idea**](#original-idea)
+* [**Original idea**](Original-idea#original-idea)
 * [**The main idea**]()
 * [**Maximum likelihood estimation**]()
     * Normal distribution 
