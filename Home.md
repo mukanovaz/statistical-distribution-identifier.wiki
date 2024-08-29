@@ -10,13 +10,13 @@
     * Exponential distribution 
     * Poisson distribution 
     * Uniform distribution 
-* [**Probability Density Function (PDF)**]()
+* [**Probability Density Function (PDF)**](Theory#probability-density)
     * Probability density for normal distribution 
     * Probability density for exponential distributions 
     * Probability density for a uniform distribution 
     * Probability density for the Poisson distribution 
-* [**Frequency histogram (frequency histogram)**]()
-* [**Density histogram**]()
+* [**Frequency histogram (frequency histogram)**](Theory#frequency-histogram)
+* [**Density histogram**](Theory#density-histogram)
 * [**Residual sum of squares (RSS)**](Theory#residual-sum-of-squares-rss)
 
 ## Implementation 
