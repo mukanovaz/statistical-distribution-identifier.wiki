@@ -4,7 +4,7 @@
 ## Theory
 
 * [**Original idea**]()
-* [**Implementation**]()
+* [**The main idea**]()
 * [**Maximum likelihood estimation**]()
     * Normal distribution 
     * Exponential distribution 
@@ -41,3 +41,4 @@
 * **PDF** - [Probability density function](https://en.wikipedia.org/wiki/Probability_density_function)
 * **SMP** - [Symmetric multiprocessing](https://en.wikipedia.org/wiki/Symmetric_multiprocessing)
 * **RSS** - [Residual sum of squares](https://en.wikipedia.org/wiki/Residual_sum_of_squares)
+* **MLE** - [Maximum likelihood estimation](https://en.wikipedia.org/wiki/Maximum_likelihood_estimation)
